@@ -44,6 +44,13 @@ Sole developer, built end to end: live calling with CallKit, live streaming and 
 More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyEat · Brancho · Keyware, and others.
 👉 See them all on [mayur-bio.web.app](https://mayur-bio.web.app)
 
+## 🧪 Open source
+
+<a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mjdeveloper1995&repo=flutter-realtime-chat&theme=radical&hide_border=true" alt="flutter-realtime-chat"/></a>
+
+**[Flutter Realtime Chat](https://github.com/mjdeveloper1995/flutter-realtime-chat):** a production-style chat app with Flutter, Firebase, Clean Architecture and BLoC.
+Live 1:1 chat · online status · typing indicator · read receipts · photo messages · push notifications via Cloud Functions · tests and CI.
+
 ## 🤝 How I can help
 
 - End-to-end Android and Flutter apps, from idea to store
