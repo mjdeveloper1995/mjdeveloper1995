@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mjdeveloper1995/mjdeveloper1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=180&section=header&text=Hi,%20I'm%20Mayur%20Jain%20👋&fontColor=ffffff&fontSize=40&fontAlignY=35&desc=Senior%20Mobile%20Application%20Developer%20·%20Android%20%26%20Flutter&descAlignY=58&descSize=18" width="100%"/>
 
-Here are some ideas to get you started:
+<a href="https://mayur-bio.web.app"><img src="https://img.shields.io/badge/Website-mayur--bio.web.app-7c3aed?style=for-the-badge&logo=firebase&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/mayurjain-mobile"><img src="https://img.shields.io/badge/LinkedIn-mayurjain--mobile-ec4899?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mjdeveloper.ind@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-a855f7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 🚀 About me
+
+I build **Android and Flutter apps that real people use every day**, and I've been doing it for **10+ years**.
+
+- 💼 Senior Mobile Application Developer, leading apps from idea to Play Store and App Store
+- 📱 ~3 years on a US app with **10M+ users**
+- ⚡ Real-time features: calling (CallKit, WebRTC), live streaming, chat, push notifications
+- 🤖 AI-powered development with Claude, Cursor and Gemini, plus **n8n** automation
+- 🌍 Based in Ahmedabad, India · **Open to remote roles and freelance projects**
+
+## 🛠️ Tech stack
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+</p>
+
+**Architecture:** MVVM · Clean Architecture · BLoC · Provider · Dependency Injection · CI/CD
+
+## 🌟 Featured work
+
+**[AstroGuruji](https://play.google.com/store/search?q=astroguruji&c=apps&hl=en-IN)** (Android + iOS)
+Sole developer, built end to end: live calling with CallKit, live streaming and custom chat.
+📈 **1M+ users in 10 months.** *(Code is private.)*
+
+More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyEat · Brancho · Keyware, and others.
+👉 See them all on [mayur-bio.web.app](https://mayur-bio.web.app)
+
+## 🤝 How I can help
+
+- End-to-end Android and Flutter apps, from idea to store
+- MVPs in weeks, with calling, live streaming and chat
+- App rescue: fix crashes, speed up, migrate Java → Kotlin or Flutter
+- AI features in apps, and n8n automation for business workflows
+
+## 📊 GitHub stats
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mjdeveloper1995&show_icons=true&count_private=true&theme=radical&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjdeveloper1995&layout=compact&theme=radical&hide_border=true"/>
+</div>
+
+<div align="center">
+
+**💬 Have an app idea? [Let's talk](mailto:mjdeveloper.ind@gmail.com).**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,100:7c3aed&height=100&section=footer" width="100%"/>
+
+</div>
