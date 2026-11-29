@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=180&section=header&text=Hi,%20I'm%20Mayur%20Jain%20👋&fontColor=ffffff&fontSize=40&fontAlignY=35&desc=Senior%20Mobile%20Application%20Developer%20·%20Android%20%26%20Flutter&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=200&section=header&text=Hi%2C%20I%27m%20Mayur%20Jain&fontColor=ffffff&fontSize=44&fontAlignY=35&desc=Senior%20Mobile%20Application%20Developer%20%7C%20Android%20and%20Flutter&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://mayur-bio.web.app"><img src="https://img.shields.io/badge/Website-mayur--bio.web.app-7c3aed?style=for-the-badge&logo=firebase&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/mayurjain-mobile"><img src="https://img.shields.io/badge/LinkedIn-mayurjain--mobile-ec4899?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -50,13 +50,6 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 - MVPs in weeks, with calling, live streaming and chat
 - App rescue: fix crashes, speed up, migrate Java → Kotlin or Flutter
 - AI features in apps, and n8n automation for business workflows
-
-## 📊 GitHub stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mjdeveloper1995&show_icons=true&count_private=true&theme=radical&hide_border=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjdeveloper1995&layout=compact&theme=radical&hide_border=true"/>
-</div>
 
 <div align="center">
 
