@@ -26,6 +26,7 @@ I build **Android and Flutter apps that real people use every day**, and I've be
 <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Room%20%C2%B7%20Hilt-3DDC84?style=flat-square&logo=android&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white"/>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
@@ -46,9 +47,17 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 
 ## 🧪 Open source
 
+<p>
+<a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mjdeveloper1995&repo=android-expense-tracker&theme=radical&hide_border=true" alt="android-expense-tracker"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mjdeveloper1995&repo=flutter-realtime-chat&theme=radical&hide_border=true" alt="flutter-realtime-chat"/></a>
+</p>
 
-**[Flutter Realtime Chat](https://github.com/mjdeveloper1995/flutter-realtime-chat):** a production-style chat app with Flutter, Firebase, Clean Architecture and BLoC.
+**[Pocket Ledger](https://github.com/mjdeveloper1995/android-expense-tracker)** (native Android): an offline-first expense tracker with Kotlin, Jetpack Compose, Room, Hilt and multi-module Clean Architecture.
+Dashboard with hand-drawn Compose charts · search, filters and swipe-to-undo · monthly budgets · CSV export · dark mode · 46 tests incl. Roborazzi screenshots · CI.
+
+<a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="https://raw.githubusercontent.com/mjdeveloper1995/android-expense-tracker/main/docs/screenshots/showcase.png" alt="Pocket Ledger screens" width="100%"/></a>
+
+**[Flutter Realtime Chat](https://github.com/mjdeveloper1995/flutter-realtime-chat)** (Flutter): a production-style chat app with Flutter, Firebase, Clean Architecture and BLoC.
 Live 1:1 chat · online status · typing indicator · read receipts · photo messages · push notifications via Cloud Functions · tests and CI.
 
 ## 🤝 How I can help
