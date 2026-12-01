@@ -48,14 +48,12 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
-<a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mjdeveloper1995&repo=android-expense-tracker&theme=radical&hide_border=true" alt="android-expense-tracker"/></a>
-<a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mjdeveloper1995&repo=flutter-realtime-chat&theme=radical&hide_border=true" alt="flutter-realtime-chat"/></a>
+<a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="assets/cards/android-expense-tracker.svg" alt="android-expense-tracker" width="49%"/></a>
+<a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
 
 **[Pocket Ledger](https://github.com/mjdeveloper1995/android-expense-tracker)** (native Android): an offline-first expense tracker with Kotlin, Jetpack Compose, Room, Hilt and multi-module Clean Architecture.
-Dashboard with hand-drawn Compose charts · search, filters and swipe-to-undo · monthly budgets · CSV export · dark mode · 46 tests incl. Roborazzi screenshots · CI.
-
-<a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="https://raw.githubusercontent.com/mjdeveloper1995/android-expense-tracker/main/docs/screenshots/showcase.png" alt="Pocket Ledger screens" width="100%"/></a>
+Dashboard with Compose charts · search, filters and swipe-to-undo · monthly budgets · CSV export · dark mode · 46 tests and CI.
 
 **[Flutter Realtime Chat](https://github.com/mjdeveloper1995/flutter-realtime-chat)** (Flutter): a production-style chat app with Flutter, Firebase, Clean Architecture and BLoC.
 Live 1:1 chat · online status · typing indicator · read receipts · photo messages · push notifications via Cloud Functions · tests and CI.
