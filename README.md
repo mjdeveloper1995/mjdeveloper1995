@@ -48,9 +48,13 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
+<a href="https://github.com/mjdeveloper1995/android-repo-radar"><img src="assets/cards/android-repo-radar.svg" alt="android-repo-radar" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="assets/cards/android-expense-tracker.svg" alt="android-expense-tracker" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
+
+**[Repo Radar](https://github.com/mjdeveloper1995/android-repo-radar)** (native Android): find GitHub repos and get notified when they ship a release. Kotlin, Jetpack Compose, Paging 3, Retrofit, Room, WorkManager and Hilt.
+Infinite search cached for offline · background release checks with ETags · notifications with deep links · dark mode · 77 tests and CI.
 
 **[Pocket Ledger](https://github.com/mjdeveloper1995/android-expense-tracker)** (native Android): an offline-first expense tracker with Kotlin, Jetpack Compose, Room, Hilt and multi-module Clean Architecture.
 Dashboard with Compose charts · search, filters and swipe-to-undo · monthly budgets · CSV export · dark mode · 46 tests and CI.
