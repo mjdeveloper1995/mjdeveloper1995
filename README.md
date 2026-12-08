@@ -24,6 +24,7 @@ I build **Android and Flutter apps that real people use every day**, and I've be
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-A97BFF?style=flat-square&logo=kotlin&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/Room%20%C2%B7%20Hilt-3DDC84?style=flat-square&logo=android&logoColor=white"/>
@@ -48,10 +49,14 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
+<a href="https://github.com/mjdeveloper1995/kmp-ai-assistant"><img src="assets/cards/kmp-ai-assistant.svg" alt="kmp-ai-assistant" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-repo-radar"><img src="assets/cards/android-repo-radar.svg" alt="android-repo-radar" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="assets/cards/android-expense-tracker.svg" alt="android-expense-tracker" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
+
+**[Saathi AI assistant](https://github.com/mjdeveloper1995/kmp-ai-assistant)** (Compose Multiplatform: Android, iOS, Desktop): one Kotlin codebase for a streaming AI chat app that works with Claude, Gemini or a local model through Ollama.
+Smart actions (summarize, translate, explain code) · bring your own key, kept in Keystore / Keychain · saved chats with Room KMP · demo mode · 70 tests and CI.
 
 **[Repo Radar](https://github.com/mjdeveloper1995/android-repo-radar)** (native Android): find GitHub repos and get notified when they ship a release. Kotlin, Jetpack Compose, Paging 3, Retrofit, Room, WorkManager and Hilt.
 Infinite search cached for offline · background release checks with ETags · notifications with deep links · dark mode · 77 tests and CI.
