@@ -49,6 +49,7 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
+<a href="https://github.com/mjdeveloper1995/field_sync"><img src="assets/cards/field_sync.svg" alt="field_sync" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-offline-field-app"><img src="assets/cards/flutter-offline-field-app.svg" alt="flutter-offline-field-app" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/kmp-ai-assistant"><img src="assets/cards/kmp-ai-assistant.svg" alt="kmp-ai-assistant" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-repo-radar"><img src="assets/cards/android-repo-radar.svg" alt="android-repo-radar" width="49%"/></a>
@@ -56,8 +57,11 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
 
+**[field_sync](https://pub.dev/packages/field_sync)** (Flutter and Dart package, on pub.dev): offline-first sync for any backend. Edits save on the device and sync when the network is back.
+Field-level merge · conflicts wait for a person · retries that never save twice · file uploads · SQLite storage with [field_sync_drift](https://pub.dev/packages/field_sync_drift) · 112 tests and CI.
+
 **[FieldLog](https://github.com/mjdeveloper1995/flutter-offline-field-app)** (Flutter): an offline-first field inspection app. Jobs, checklists, photos, signature and GPS all work with zero network.
-Hand-written sync engine: outbox with idempotent retries and backoff · field-level 3-way merge · conflict review screen · Riverpod 3 + Drift · Dart server · 70 tests and CI.
+Built on field_sync, which started as its sync engine: outbox with retries · conflict review screen · network simulator · Riverpod 3 + Drift · Dart server · 26 tests and CI.
 
 **[Saathi AI assistant](https://github.com/mjdeveloper1995/kmp-ai-assistant)** (Compose Multiplatform: Android, iOS, Desktop): one Kotlin codebase for a streaming AI chat app that works with Claude, Gemini or a local model through Ollama.
 Smart actions (summarize, translate, explain code) · bring your own key, kept in Keystore / Keychain · saved chats with Room KMP · demo mode · 70 tests and CI.
