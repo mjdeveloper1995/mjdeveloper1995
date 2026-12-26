@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=200&section=header&text=Hi%2C%20I%27m%20Mayur%20Jain&fontColor=ffffff&fontSize=44&fontAlignY=35&desc=Senior%20Mobile%20Application%20Developer%20%7C%20Android%20and%20Flutter&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=200&section=header&text=Hi%2C%20I%27m%20Mayur%20Jain&fontColor=ffffff&fontSize=44&fontAlignY=35&desc=Senior%20Mobile%20Application%20Developer%20%7C%20Android%20and%20Flutter&descAlignY=58&descSize=18" alt="Mayur Jain, Senior Android and Flutter App Developer" width="100%"/>
 
-<a href="https://mayur-bio.web.app"><img src="https://img.shields.io/badge/Website-mayur--bio.web.app-7c3aed?style=for-the-badge&logo=firebase&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/mayurjain-mobile"><img src="https://img.shields.io/badge/LinkedIn-mayurjain--mobile-ec4899?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mjdeveloper.ind@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-a855f7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+# Mayur Jain, Senior Android & Flutter Developer
+
+[Portfolio website](https://mayur-bio.web.app) · Ahmedabad, India
+
+<a href="https://mayur-bio.web.app"><img alt="Mayur Jain portfolio website" src="https://img.shields.io/badge/Website-mayur--bio.web.app-7c3aed?style=for-the-badge&logo=firebase&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/mayurjain-mobile"><img alt="Mayur Jain on LinkedIn" src="https://img.shields.io/badge/LinkedIn-mayurjain--mobile-ec4899?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mjdeveloper.ind@gmail.com"><img alt="Email Mayur Jain" src="https://img.shields.io/badge/Email-Hire%20me-a855f7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
 ## 🚀 About me
 
-I build **Android and Flutter apps that real people use every day**, and I've been doing it for **10+ years**.
+I'm **Mayur Jain**, and I build **Android and Flutter apps that real people use every day**, and I've been doing it for **10+ years**.
 
 - 💼 Senior Mobile Application Developer, leading apps from idea to Play Store and App Store
 - 📱 ~3 years on a US app with **10M+ users**
@@ -53,7 +57,7 @@ Sole developer, built end to end: live calling with CallKit, live streaming and 
 📈 **1M+ users in 10 months.** *(Code is private.)*
 
 More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyEat · Brancho · Keyware, and others.
-👉 See them all on [mayur-bio.web.app](https://mayur-bio.web.app)
+👉 See them all on [Mayur Jain's portfolio, mayur-bio.web.app](https://mayur-bio.web.app)
 
 ## 🧪 Open source
 
