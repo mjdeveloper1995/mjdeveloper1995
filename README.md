@@ -62,12 +62,16 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
+<a href="https://github.com/mjdeveloper1995/flutter-native-calls-benchmark"><img src="assets/cards/flutter-native-calls-benchmark.svg" alt="flutter-native-calls-benchmark" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-offline-field-app"><img src="assets/cards/flutter-offline-field-app.svg" alt="flutter-offline-field-app" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/kmp-ai-assistant"><img src="assets/cards/kmp-ai-assistant.svg" alt="kmp-ai-assistant" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-repo-radar"><img src="assets/cards/android-repo-radar.svg" alt="android-repo-radar" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="assets/cards/android-expense-tracker.svg" alt="android-expense-tracker" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
+
+**[Native Calls Benchmark](https://github.com/mjdeveloper1995/flutter-native-calls-benchmark)** (Flutter + Kotlin): the same Kotlin job through MethodChannel, Pigeon, Pigeon JNI and JNIgen, measured on my own Samsung M51.
+Six cases from two ints to 1 MB · a scrolling test that shows which calls drop frames · raw results in the repo · 42 tests and CI.
 
 **[FieldLog](https://github.com/mjdeveloper1995/flutter-offline-field-app)** (Flutter): an offline-first field inspection app. Jobs, checklists, photos, signature and GPS all work with zero network.
 Built on [field_sync](https://pub.dev/packages/field_sync), which started as its sync engine: outbox with retries · conflict review screen · network simulator · Riverpod 3 + Drift · Dart server · 26 tests and CI.
