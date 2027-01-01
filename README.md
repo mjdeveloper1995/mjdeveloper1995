@@ -64,6 +64,7 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 ## 🧪 Open source
 
 <p>
+<a href="https://github.com/mjdeveloper1995/flutter-bill-split"><img src="assets/cards/flutter-bill-split.svg" alt="flutter-bill-split" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-native-calls-benchmark"><img src="assets/cards/flutter-native-calls-benchmark.svg" alt="flutter-native-calls-benchmark" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-offline-field-app"><img src="assets/cards/flutter-offline-field-app.svg" alt="flutter-offline-field-app" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/kmp-ai-assistant"><img src="assets/cards/kmp-ai-assistant.svg" alt="kmp-ai-assistant" width="49%"/></a>
@@ -71,6 +72,9 @@ More apps I've led and released: Vyaro · Fitness Forge · MyCare Plus · HappyE
 <a href="https://github.com/mjdeveloper1995/android-expense-tracker"><img src="assets/cards/android-expense-tracker.svg" alt="android-expense-tracker" width="49%"/></a>
 <a href="https://github.com/mjdeveloper1995/flutter-realtime-chat"><img src="assets/cards/flutter-realtime-chat.svg" alt="flutter-realtime-chat" width="49%"/></a>
 </p>
+
+**[BillBaant](https://github.com/mjdeveloper1995/flutter-bill-split)** (Flutter): scan a restaurant bill, tap who had what, and send each friend a UPI QR for their exact share.
+Reads bills on the phone with ML Kit · GST shared by what each person ate · built on [rupee](https://pub.dev/packages/rupee) · no internet permission on Android · 66 tests and CI.
 
 **[Native Calls Benchmark](https://github.com/mjdeveloper1995/flutter-native-calls-benchmark)** (Flutter + Kotlin): the same Kotlin job through MethodChannel, Pigeon, Pigeon JNI and JNIgen, measured on my own Samsung M51.
 Six cases from two ints to 1 MB · a scrolling test that shows which calls drop frames · raw results in the repo · 42 tests and CI.
